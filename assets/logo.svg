@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#3a1c07"/><stop offset="100%" stop-color="#140b05"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/><stop offset="55%" stop-color="#f97316"/><stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="52" fill="url(#bg)"/>
+  <circle cx="120" cy="118" r="86" fill="none" stroke="#fb923c" stroke-opacity="0.35" stroke-dasharray="3 7"/>
+  <g stroke="#f97316" stroke-opacity="0.75" stroke-width="3">
+    <line x1="120" y1="118" x2="52" y2="66"/><line x1="120" y1="118" x2="188" y2="62"/>
+    <line x1="120" y1="118" x2="196" y2="164"/><line x1="120" y1="118" x2="46" y2="170"/>
+    <line x1="52" y1="66" x2="188" y2="62"/><line x1="46" y1="170" x2="196" y2="164"/>
+  </g>
+  <path d="M120 62 C138 88 146 102 146 122 a26 26 0 1 1 -52 0 C94 102 104 86 120 62 Z" fill="url(#flame)"/>
+  <path d="M120 96 C129 108 132 114 132 124 a12 12 0 1 1 -24 0 C108 114 112 106 120 96 Z" fill="#fde68a"/>
+  <g fill="#f97316" stroke="#ffedd5" stroke-width="3">
+    <circle cx="52" cy="66" r="13"/><circle cx="188" cy="62" r="11"/>
+    <circle cx="196" cy="164" r="12"/><circle cx="46" cy="170" r="10"/>
+  </g>
+  <circle cx="120" cy="118" r="7" fill="#431407"/>
+  <text x="120" y="222" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="800" fill="#fdba74">ARA 1368</text>
+</svg>

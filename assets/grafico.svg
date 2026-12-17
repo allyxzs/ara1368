@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620">
+<defs><radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0%" stop-color="#3a1c07"/><stop offset="60%" stop-color="#1d1007"/><stop offset="100%" stop-color="#120a05"/></radialGradient></defs>
+<rect width="960" height="620" fill="url(#bg)"/>
+<circle cx="480" cy="326" r="90" fill="none" stroke="#fb923c" stroke-opacity="0.14" stroke-dasharray="3 7"/>
+<circle cx="480" cy="326" r="160" fill="none" stroke="#fb923c" stroke-opacity="0.14" stroke-dasharray="3 7"/>
+<circle cx="480" cy="326" r="230" fill="none" stroke="#fb923c" stroke-opacity="0.14" stroke-dasharray="3 7"/>
+<text x="48" y="56" font-family="sans-serif" font-size="30" font-weight="800" fill="#fff7ed">ARA 1368 — Celebration Map</text>
+<text x="48" y="84" font-family="sans-serif" font-size="15" fill="#fdba74">Fictional demo festivals · lines = shared traits supplied in the data · 2026-12-17</text>
+<line x1="480.0" y1="147.2" x2="480.0" y2="504.8" stroke="#f97316" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="480.0" y1="147.2" x2="262.0" y2="326.0" stroke="#f97316" stroke-opacity="0.55" stroke-width="3"/>
+<line x1="480.0" y1="147.2" x2="698.0" y2="326.0" stroke="#f97316" stroke-opacity="0.55" stroke-width="3"/>
+<line x1="480.0" y1="147.2" x2="634.1" y2="452.4" stroke="#f97316" stroke-opacity="0.55" stroke-width="3"/>
+<line x1="480.0" y1="147.2" x2="634.1" y2="199.6" stroke="#f97316" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="480.0" y1="147.2" x2="325.9" y2="452.4" stroke="#f97316" stroke-opacity="0.55" stroke-width="3"/>
+<line x1="698.0" y1="326.0" x2="262.0" y2="326.0" stroke="#f97316" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="698.0" y1="326.0" x2="634.1" y2="452.4" stroke="#f97316" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="698.0" y1="326.0" x2="325.9" y2="452.4" stroke="#f97316" stroke-opacity="0.55" stroke-width="3"/>
+<line x1="634.1" y1="452.4" x2="480.0" y2="504.8" stroke="#f97316" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="634.1" y1="452.4" x2="262.0" y2="326.0" stroke="#f97316" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="634.1" y1="199.6" x2="480.0" y2="504.8" stroke="#f97316" stroke-opacity="0.55" stroke-width="4"/>
+<line x1="634.1" y1="199.6" x2="634.1" y2="452.4" stroke="#f97316" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="325.9" y1="452.4" x2="262.0" y2="326.0" stroke="#f97316" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="480.0" cy="147.2" r="27.4" fill="#fbbf24" fill-opacity="0.9" stroke="#ffedd5" stroke-width="2"/>
+<text x="480.0" y="109.8" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffedd5">Emberfall Gathering</text>
+<text x="480.0" y="151.2" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#431407">6</text>
+<circle cx="634.1" cy="199.6" r="20.2" fill="#f97316" fill-opacity="0.9" stroke="#ffedd5" stroke-width="2"/>
+<text x="662.3" y="204.6" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffedd5">River Lantern Night</text>
+<text x="634.1" y="203.6" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#431407">3</text>
+<circle cx="698.0" cy="326.0" r="22.6" fill="#f97316" fill-opacity="0.9" stroke="#ffedd5" stroke-width="2"/>
+<text x="728.6" y="331.0" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffedd5">Harvest Moon Fair</text>
+<text x="698.0" y="330.0" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#431407">4</text>
+<circle cx="634.1" cy="452.4" r="25.0" fill="#f97316" fill-opacity="0.9" stroke="#ffedd5" stroke-width="2"/>
+<text x="667.1" y="457.4" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffedd5">Masked Street Parade</text>
+<text x="634.1" y="456.4" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#431407">5</text>
+<circle cx="480.0" cy="504.8" r="20.2" fill="#f97316" fill-opacity="0.9" stroke="#ffedd5" stroke-width="2"/>
+<text x="480.0" y="545.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffedd5">Boat Blessing Day</text>
+<text x="480.0" y="508.8" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#431407">3</text>
+<circle cx="325.9" cy="452.4" r="20.2" fill="#f97316" fill-opacity="0.9" stroke="#ffedd5" stroke-width="2"/>
+<text x="297.7" y="457.4" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffedd5">Sweet Corn Festival</text>
+<text x="325.9" y="456.4" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#431407">3</text>
+<circle cx="262.0" cy="326.0" r="22.6" fill="#f97316" fill-opacity="0.9" stroke="#ffedd5" stroke-width="2"/>
+<text x="231.4" y="331.0" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffedd5">Drum Circle Solstice</text>
+<text x="262.0" y="330.0" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#431407">4</text>
+<circle cx="325.9" cy="199.6" r="13.0" fill="#78716c" fill-opacity="0.9" stroke="#ffedd5" stroke-width="2"/>
+<text x="304.9" y="204.6" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffedd5">Kite Hill Celebration</text>
+<text x="325.9" y="203.6" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#431407">0</text>
+<text x="48" y="592" font-family="sans-serif" font-size="14" fill="#fdba74">Hub: Emberfall Gathering (degree 6) · 8 festivals · 14 connections · 2 groups</text>
+</svg>
