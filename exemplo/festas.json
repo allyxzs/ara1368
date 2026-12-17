@@ -1,0 +1,14 @@
+{
+  "festivals": [
+    {"name": "Emberfall Gathering", "month": 6, "region": "Highlands", "traits": ["bonfire", "dance", "music", "sweets"]},
+    {"name": "River Lantern Night", "month": 8, "region": "Riverbank", "traits": ["boats", "lanterns", "music", "water"]},
+    {"name": "Harvest Moon Fair", "month": 9, "region": "Plains", "traits": ["crafts", "dance", "harvest", "sweets"]},
+    {"name": "Masked Street Parade", "month": 2, "region": "Old Town", "traits": ["costumes", "dance", "masks", "music"]},
+    {"name": "Boat Blessing Day", "month": 8, "region": "Coast", "traits": ["boats", "music", "water"]},
+    {"name": "Sweet Corn Festival", "month": 6, "region": "Plains", "traits": ["bonfire", "harvest", "sweets"]},
+    {"name": "Drum Circle Solstice", "month": 12, "region": "Highlands", "traits": ["bonfire", "dance", "drums"]},
+    {"name": "Kite Hill Celebration", "month": 4, "region": "Hillcrest", "traits": ["kites", "picnic", "wind"]}
+  ],
+  "from": "River Lantern Night",
+  "to": "Drum Circle Solstice"
+}
